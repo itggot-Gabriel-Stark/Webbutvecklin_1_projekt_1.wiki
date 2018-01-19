@@ -1,0 +1,14 @@
+# 2018-01-19
+
+## Vad har jag gjort idag?
+* Gjorde ett konto på github och skapade en repo.
+* Gjorde en skiss över hur gridet skulle se ut.
+* Började med gridet för mobile first.
+
+## Vad var svårt idag?
+* Att komma på exakt hur griddet se ut.
+* Jag hade hjärnsläpp i början så jag var tvungen att fråga runt och kolla på gamla filer.
+
+## Vad ska jag göra nästa gång?
+* Jag ska fortsätta med att sätta inte fler articles och slänga in bilder.
+* Jag ska göra en dank header.
