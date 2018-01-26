@@ -12,3 +12,19 @@
 ## Vad ska jag göra nästa gång?
 * Jag ska fortsätta med att sätta inte fler articles och slänga in bilder.
 * Jag ska göra en dank header.
+
+
+# 2018-01-26
+
+## Vad har jag gjort idag?
+* La till en header.
+* La till alla bilder.
+* La till all texten som jag ska ha på första sidan.
+
+## Vad var svårt idag?
+* Att få alla bilder att se bra ut på sidan.
+* Att göra headern snygg. (Misslyckades med det...)
+
+## Vad ska jag göra nästa gång?
+* Jag ska börja göra under sidorna.
+* Försöka fixa till headern.
