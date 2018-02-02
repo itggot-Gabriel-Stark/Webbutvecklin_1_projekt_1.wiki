@@ -1,3 +1,17 @@
+# 2018-02-02
+
+## Vad har jag gjort idag?
+* Jag har skapat alla under sidor.
+* Jag har länkat all css.
+
+## Vad var svårt idag?
+* Att fixa med knappen på första.
+* Det var inte svårt, men det var jobbigt att länka in css.
+
+## Vad ska jag göra nästa gång?
+* Jag ska göra klart den första under sidan och sen göra likadant.
+
+
 # 2018-01-26
 
 ## Vad har jag gjort idag?
