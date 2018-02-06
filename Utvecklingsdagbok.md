@@ -1,3 +1,14 @@
+# 2018-02-06
+
+## Vad har jag gjort idag?
+* Fixat efter feedbacken jag fick under min presentation i gsd.
+
+## Vad var svårt idag?
+* Inget.
+
+## Vad ska jag göra nästa gång?
+* Jag ska göra klart den första under sidan och sen göra likadant på resten.
+
 # 2018-02-02
 
 ## Vad har jag gjort idag?
@@ -9,7 +20,7 @@
 * Det var inte svårt, men det var jobbigt att länka in css.
 
 ## Vad ska jag göra nästa gång?
-* Jag ska göra klart den första under sidan och sen göra likadant.
+* Jag ska göra klart den första under sidan och sen göra likadant på resten.
 
 
 # 2018-01-26
