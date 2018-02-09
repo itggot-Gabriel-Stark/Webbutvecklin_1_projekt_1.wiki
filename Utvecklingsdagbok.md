@@ -9,6 +9,7 @@
 ## Vad ska jag göra nästa gång?
 * Jag ska göra klart den första under sidan och sen göra likadant på resten.
 
+
 # 2018-02-02
 
 ## Vad har jag gjort idag?
@@ -37,6 +38,7 @@
 ## Vad ska jag göra nästa gång?
 * Jag ska börja göra under sidorna.
 * Försöka fixa till headern.
+
 
 # 2018-01-19
 
