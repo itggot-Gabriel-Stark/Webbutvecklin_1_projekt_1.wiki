@@ -1,3 +1,14 @@
+# 2018-02-09
+
+## Vad har jag gjort idag?
+* Jag har fixat alla dom första undersidorna och skapat order sidan.
+
+## Vad var svårt idag?
+* Att få knappen som leder till order att funka.
+
+## Vad ska jag göra nästa gång?
+* Jag ska göra klart order sidan och sen blinddate sidan.
+
 # 2018-02-06
 
 ## Vad har jag gjort idag?
