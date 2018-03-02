@@ -1,3 +1,14 @@
+# 2018-03-02
+
+## Vad har jag gjort idag?
+* Jag gjorde klart formulär sidan där man fixar inför blinddaten.
+
+## Vad var svårt idag?
+* Att veta vad jag skulle använda för input fält.
+
+## Vad ska jag göra nästa gång?
+* Jag ska göra klart order sidan och desktop anpassa.
+
 # 2018-02-09
 
 ## Vad har jag gjort idag?
