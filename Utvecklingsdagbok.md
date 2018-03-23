@@ -1,3 +1,14 @@
+# 2018-03-23
+
+## Vad har jag gjort idag?
+* Jag har fixat stasis på alla HTML dokument, ändrat lite på layouten så att det passade bättre och fixat lite med ccs.
+
+## Vad var svårt idag?
+* Att det var svårt att lägga in allt så att det fortfarande såg snyggt ut.
+
+## Vad ska jag göra nästa gång?
+* Jag ska fixa en photoshopad bild som jag kanske kommer använda.
+
 # 2018-03-02
 
 ## Vad har jag gjort idag?
